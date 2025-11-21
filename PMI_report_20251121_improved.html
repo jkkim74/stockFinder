@@ -1,0 +1,211 @@
+﻿
+    <html><head><meta charset='utf-8'>
+    <title>PMI 리포트 20251121 (개선판)</title>
+    <style>
+      body { font-family: 'Segoe UI', Arial, sans-serif; background: #f8f9fa; padding: 20px; line-height: 1.6; }
+      h1, h3 { color: #2c3e50; margin-top: 30px; }
+      h1 { border-bottom: 3px solid #3498db; padding-bottom: 10px; }
+      table { border-collapse: collapse; width: 100%; margin: 15px 0; background: white; 
+               box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+      th { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; 
+            padding: 12px 8px; font-weight: 600; text-align: center; }
+      td { padding: 10px 8px; text-align: center; border-bottom: 1px solid #eee; }
+      tr:hover { background-color: #f8f9fa; }
+      .premium-section { border-left: 4px solid #e74c3c; padding-left: 20px; margin: 20px 0; }
+      .normal-section { border-left: 4px solid #3498db; padding-left: 20px; margin: 20px 0; }
+      ul { margin-left: 20px; }
+      li { margin-bottom: 8px; }
+      .info-box { background: #e8f4fd; border: 1px solid #bee5eb; border-radius: 5px; 
+                   padding: 15px; margin: 20px 0; }
+    </style></head><body>
+      <h1>📈 Power Momentum Index (PMI) 종합 리포트 (완전 개선판)</h1>
+      <div class="info-box">
+        <p><b>📅 데이터 기준일:</b> 20251121</p>
+        <p><b>🔧 주요 개선:</b> inf 값 오류 해결, 이중 필터링, 안정성 강화</p>
+      </div>
+      
+    <h3>📊 시장 요약</h3>
+    <p><strong>프리미엄 조건</strong> (상승률 5%↑, 거래대금 1000억↑, 시총 5000억↑): <b>5개</b></p>
+    <p><strong>일반 조건</strong> (상승률 3%↑, 거래대금 300억↑, 시총 3000억↑): <b>3개</b></p>
+    
+        <h3>🏆 프리미엄 종목 리스트</h3>
+        <div class="premium-section">
+        <table border="1" class="dataframe premium-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>종목명</th>
+      <th>상승률(%)</th>
+      <th>PMI</th>
+      <th>Vratio</th>
+      <th>ClosePos</th>
+      <th>Pgap(%)</th>
+      <th>신고가</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>에스피지</td>
+      <td>12.47</td>
+      <td><b style='color:#0066ff; font-weight:bold'>3.56 (주의)</b></td>
+      <td><b style='color:#0066ff; font-weight:bold'>4.41 (주의)</b></td>
+      <td><b style='color:#ff0000; font-size:16px'>0.78 (좋음)</b></td>
+      <td>-3.65</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>로킷헬스케어</td>
+      <td>12.54</td>
+      <td><b style='color:#0066ff; font-weight:bold'>2.71 (주의)</b></td>
+      <td>1.99</td>
+      <td><b style='color:#ff0000; font-size:16px'>0.76 (좋음)</b></td>
+      <td>-3.39</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>온코닉테라퓨틱스</td>
+      <td>8.27</td>
+      <td>1.38</td>
+      <td><b style='color:#ff0000; font-size:16px'>2.3 (좋음)</b></td>
+      <td>0.69</td>
+      <td>-3.15</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>디앤디파마텍</td>
+      <td>7.89</td>
+      <td>1.23</td>
+      <td>1.8</td>
+      <td><b style='color:#ff0000; font-size:16px'>0.76 (좋음)</b></td>
+      <td>-3.83</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>코오롱티슈진</td>
+      <td>9.61</td>
+      <td>0.23</td>
+      <td><b style='color:#0066ff; font-weight:bold'>3.08 (주의)</b></td>
+      <td><b style='color:#ff0000; font-size:16px'>0.83 (좋음)</b></td>
+      <td>-3.26</td>
+      <td>✅</td>
+    </tr>
+  </tbody>
+</table></div>
+        <h3>📋 일반 종목 리스트</h3>
+        <div class="normal-section">
+        <table border="1" class="dataframe normal-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>종목명</th>
+      <th>상승률(%)</th>
+      <th>PMI</th>
+      <th>Vratio</th>
+      <th>ClosePos</th>
+      <th>Pgap(%)</th>
+      <th>신고가</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>한라캐스트</td>
+      <td>3.78</td>
+      <td><b style='color:#ff0000; font-size:16px'>0.96 (좋음)</b></td>
+      <td><b style='color:#ff0000; font-size:16px'>2.1 (좋음)</b></td>
+      <td>0.6</td>
+      <td>-4.19</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>인투셀</td>
+      <td>3.21</td>
+      <td>0.16</td>
+      <td>1.11</td>
+      <td>0.6</td>
+      <td>-3.72</td>
+      <td>–</td>
+    </tr>
+    <tr>
+      <td>케어젠</td>
+      <td>11.73</td>
+      <td>0.12</td>
+      <td><b style='color:#0066ff; font-weight:bold'>3.37 (주의)</b></td>
+      <td><b style='color:#ff0000; font-size:16px'>0.84 (좋음)</b></td>
+      <td>-1.32</td>
+      <td>✅</td>
+    </tr>
+  </tbody>
+</table></div><h3>💡 전략 코멘트</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>종목명</th>
+      <th>현재가</th>
+      <th>PMI</th>
+      <th>Vratio</th>
+      <th>향후 방향</th>
+      <th>보유 일수</th>
+      <th>판단 근거</th>
+      <th>기관/외국인 시나리오</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>에스피지</td>
+      <td>47,800원</td>
+      <td>3.56</td>
+      <td>4.41</td>
+      <td>단기 과열 → 조정 가능성</td>
+      <td>1~3일</td>
+      <td>PMI=3.56, Pgap=-3.6% (과열)</td>
+      <td>[순매수 높음] 단기 피크 / [순매수 낮음] 조정 확대</td>
+    </tr>
+    <tr>
+      <td>디앤디파마텍</td>
+      <td>95,700원</td>
+      <td>1.23</td>
+      <td>1.80</td>
+      <td>횡보 또는 재정비 구간</td>
+      <td>3~7일</td>
+      <td>PMI=1.23</td>
+      <td>[순매수 높음] 매집 중 / [순매수 낮음] 관망 국면</td>
+    </tr>
+    <tr>
+      <td>로킷헬스케어</td>
+      <td>66,400원</td>
+      <td>2.71</td>
+      <td>1.99</td>
+      <td>단기 과열 → 조정 가능성</td>
+      <td>1~3일</td>
+      <td>PMI=2.71, Pgap=-3.4% (과열)</td>
+      <td>[순매수 높음] 단기 피크 / [순매수 낮음] 조정 확대</td>
+    </tr>
+    <tr>
+      <td>온코닉테라퓨틱스</td>
+      <td>17,550원</td>
+      <td>1.38</td>
+      <td>2.30</td>
+      <td>횡보 또는 재정비 구간</td>
+      <td>3~7일</td>
+      <td>PMI=1.38</td>
+      <td>[순매수 높음] 매집 중 / [순매수 낮음] 관망 국면</td>
+    </tr>
+  </tbody>
+</table>
+      
+    <h3>📘 지수 해설 및 개선사항</h3>
+    <ul>
+      <li><b>PMI</b>: 거래대금/시가총액(회전율) × 수익률을 반영한 모멘텀 지수<br>
+          <b>0.3~1.0</b>: 건강한 상승, <b>1.5 이상</b>: 단기 과열 신호</li>
+      <li><b>Vratio</b>: 오늘 거래량 ÷ 20일 평균 거래량 (2배↑: 강세, 3배↑: 과열)</li>
+      <li><b>ClosePos</b>: 종가 위치 (0.7↑: 강세, 0.4↓: 약세)</li>
+      <li><b>Pgap</b>: 시가 갭 비율 (8%↑: 과열 신호)</li>
+      <li><b>주요 개선사항</b>:
+        <ul>
+          <li>0으로 나누기 완전 방지 (inf 값 해결)</li>
+          <li>거래일 탐색 범위 30일로 확대</li>
+          <li>이중 필터링 시스템 (프리미엄/일반)</li>
+          <li>데이터 품질 검증 강화</li>
+        </ul>
+      </li>
+    </ul>
+    
+    </body></html>
+    
